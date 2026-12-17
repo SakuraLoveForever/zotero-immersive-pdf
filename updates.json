@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "immersive-pdf@local.polygen": {
+      "updates": [
+        {
+          "version": "1.0.3",
+          "update_link": "https://github.com/SakuraLoveForever/zotero-immersive-pdf/releases/download/v1.0.3/zotero-immersive-pdf.xpi",
+          "update_hash": "sha256:e180ba0c1e25a31cdbfc7fee543d8158c4a21e16e4c02177ba5051f78a9b93eb",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

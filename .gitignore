@@ -1,0 +1,4 @@
+dist/
+*.xpi
+*.exe
+__pycache__/

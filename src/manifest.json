@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "沉浸式阅读 · Immersive PDF",
+  "version": "1.0.3",
+  "description": "PDF 中按 F11 切换，指针移到顶部显示工具栏。支持双栏对照。",
+  "applications": {
+    "zotero": {
+      "id": "immersive-pdf@local.polygen",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.*",
+      "update_url": "https://raw.githubusercontent.com/SakuraLoveForever/zotero-immersive-pdf/main/updates.json"
+    }
+  }
+}
